@@ -63,7 +63,7 @@ Some key visualizations included in this project:
 earthquake-data-analysis
 │
 ├── notebooks
-│   └── eda.ipynb
+│   |── eda.ipynb
 │   ├── 01_regression.ipynb
 │   ├── 02_classification.ipynb
 │   ├── 03_clustering.ipynb
