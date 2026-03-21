@@ -39,6 +39,15 @@ The following analysis steps were performed:
 8. Geographic earthquake visualization
 9. Time-series earthquake frequency analysis
 
+## Machine Learning
+
+This project includes the following machine learning tasks:
+
+- Regression: Predicting earthquake magnitude
+- Classification: Categorizing earthquake severity
+- Clustering: Identifying seismic zones using K-Means
+- Time-based Modeling: Analyzing earthquake frequency trends
+
 ## Visualizations
 
 Some key visualizations included in this project:
@@ -54,7 +63,11 @@ Some key visualizations included in this project:
 earthquake-data-analysis
 │
 ├── notebooks
-│   └── earthquake_eda.ipynb
+│   └── eda.ipynb
+│   ├── 01_regression.ipynb
+│   ├── 02_classification.ipynb
+│   ├── 03_clustering.ipynb
+│   └── 04_frequency.ipynb
 │
 ├── src
 │   └── analysis scripts
